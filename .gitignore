@@ -1,0 +1,15 @@
+# MATLAB / Simulink temp & cache
+*.asv
+*.m~
+*.autosave
+slprj/
+sccprj/
+codegen/
+*.slxc
+
+# Data / traces & archives (ne pas versionner)
+SNS/**/*.csv
+SNS/**/*.zip
+*.zip
+*.rar
+*.pdf
